@@ -1,0 +1,48 @@
+/* Copyright (C) 2026 Tilton Labs, LLC. SPDX-License-Identifier: GPL-3.0-only */
+:root {
+  color-scheme: light dark;
+  font: 14px/1.45 system-ui, sans-serif;
+}
+
+body {
+  margin: 0;
+  width: 300px;
+}
+
+main {
+  padding: 16px;
+}
+
+h1 {
+  font-size: 17px;
+  margin: 0 0 10px;
+}
+
+p {
+  margin: 0 0 12px;
+}
+
+button {
+  background: #2459a6;
+  border: 0;
+  border-radius: 5px;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 600;
+  padding: 9px 12px;
+  width: 100%;
+}
+
+button:disabled {
+  cursor: wait;
+  opacity: .65;
+}
+
+#status {
+  margin: 12px 0 0;
+}
+
+#status:empty {
+  display: none;
+}

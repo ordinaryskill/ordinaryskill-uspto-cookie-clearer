@@ -1,0 +1,28 @@
+OrdinarySkill
+
+Copyright (C) 2026 Tilton Labs, LLC.
+
+The software in this repository ("this program") is free software: you
+can redistribute it and/or modify it under the terms of the GNU General
+Public License, version 3 only, as published by the Free Software
+Foundation. The full text of that license is in the file LICENSE.
+
+This program is distributed in the hope that it will be useful, but
+WITHOUT ANY WARRANTY; without even the implied warranty of
+MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE. See the GNU General
+Public License for more details.
+
+That license covers this repository only. Other parts of OrdinarySkill
+are licensed separately, each as its own COPYING file says.
+
+Trademarks. OrdinarySkill and OrdinarySkill.ai are trademarks of Tilton
+Labs, LLC. The license above grants no right to use them.
+
+Patents. OrdinarySkill is protected by U.S. Patent No. 12,793,154, owned
+by Tilton Labs, LLC. Other patents are pending. Rights under any patent
+are granted only to the extent that section 11 of the GNU General Public
+License, version 3, provides.
+
+Third-party material. Files that carry another party's notice, and
+dependencies obtained from package registries, remain under their own
+licenses.

@@ -1,0 +1,13 @@
+{
+  "manifest_version": 3,
+  "name": "Clear USPTO Cookies",
+  "version": "1.0.0",
+  "minimum_chrome_version": "130",
+  "description": "Clear cookies for uspto.gov and its subdomains.",
+  "permissions": ["cookies"],
+  "host_permissions": ["*://*.uspto.gov/*"],
+  "action": {
+    "default_title": "Clear USPTO Cookies",
+    "default_popup": "popup.html"
+  }
+}
